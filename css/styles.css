@@ -287,3 +287,8 @@ p { margin: 0 0 1em; }
 .treatments__grid.groups { grid-auto-rows: auto; }
 .treatments__grid.groups .treatment { grid-row: span 4; display: grid; grid-template-rows: subgrid; row-gap: 0; }
 .treatments__grid.groups .treatment .chips { align-self: start; }
+
+/* CTA por tratamento */
+.treatment__cta { margin-top: 18px; min-height: 44px; padding: 10px 18px; font-size: .9rem; justify-self: start; align-self: end; }
+.treatments__grid.groups .treatment { grid-row: span 5; }
+.treatments__grid:not(.groups) .treatment { grid-template-rows: auto auto 1fr auto auto; }
