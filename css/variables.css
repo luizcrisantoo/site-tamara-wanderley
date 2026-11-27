@@ -1,0 +1,32 @@
+/* Paleta do Instagram @dra.tamarawanderley: nude terracota, chocolate e dourado do monograma TW */
+:root {
+  --brand: #8f6657;
+  --brand-strong: #7a4f42;   /* botões: contraste AA com branco */
+  --brand-deep: #5e3d35;
+  --gold: #c9a96e;
+  --wine: #3f2622;           /* títulos */
+  --wine-deep: #2a1916;
+
+  --bg-1: #fbf8f5;
+  --bg-2: #f5ede8;
+  --bg-3: #ecdfd8;
+  --bg-4: #7a4f42;
+  --bg-5: #5e3d35;
+  --bg-6: #3f2622;
+  --bg-7: #2a1916;
+
+  --text: #3a2a26;
+  --text-muted: #6b5651;
+  --text-on-dark: #fbf3ee;
+  --text-on-dark-muted: #ecd9cf;
+  --line: #e8dbd3;
+
+  --font-title: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --radius: 18px;
+  --radius-lg: 28px;
+  --shadow: 0 10px 30px rgba(63, 38, 34, .12);
+  --container: 1160px;
+  --section-y: clamp(44px, 5vw, 68px);
+}
